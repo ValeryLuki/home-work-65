@@ -1,0 +1,10 @@
+{
+  "users": [
+    {
+      "email": "test@gmail.com",
+      "passwordHash": "$2b$10$Sp3b1Acy4cj0avW.x4W1HePsisIufr7I6jYA/g9XPNRRsaoSo.WR2",
+      "displayName": "Test User",
+      "id": "1759848910687"
+    }
+  ]
+}
